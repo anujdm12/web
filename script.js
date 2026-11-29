@@ -45,10 +45,10 @@ const projects = [
     id: "FILM / 007",
   },
   {
-    slug: "campus-sports-day",
-    title: "Campus Sports Highlights",
+    slug: "jayantian-cup-2026",
+    title: "Jayantian Cup 2026",
     src: "/videos/campus-sports-day.mp4",
-    description: "Highlights from a campus basketball and sports event.",
+    description: "Highlights from Jayantian Cup 2026.",
     id: "FILM / 008",
   },
 ];
