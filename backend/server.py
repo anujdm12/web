@@ -140,6 +140,9 @@ def serve_static(path):
     # Avoid the catch-all route intercepting API/admin routes
     if path.startswith('api/') or path == 'api' or path.startswith('admin'):
         abort(404)
+    # Let the frontend router serve its page URLs directly, including refreshes.
+    if path in {'about', 'works', 'skills', 'certificates', 'contact'} or path.startswith('works/'):
+        return send_from_directory(PORTFOLIO_DIR, 'index.html')
     return send_from_directory(PORTFOLIO_DIR, path)
 
 
